@@ -1,0 +1,25 @@
+{
+  "id": "fractured_space", # For the convenience of troubleshooters, include your name and the mod name, not just an acronym.
+  "name": "Fractured Space", # Displayed to the player
+  "author": "Lukas04",
+  "utility": false,
+  "version": "1.0.0",
+  "description": "A roguelike overhaul of starsector. Not compatible with most other mods unless stated on the forum page.",
+  "gameVersion": "0.98a-RC8",
+  "jars": [ "jars/FracturedSpace.jar" ],
+  "modPlugin": "fractured.FracturedSpacePlugin",
+  "dependencies": [
+    {
+      "id": "lunalib",
+      "name": "LunaLib"
+    },
+    {
+      "id": "MagicLib",
+      "name": "MagicLib"
+    },
+	{
+      "id": "shaderLib",
+      "name": "GraphicsLib"
+    },
+  ],
+}
